@@ -1,5 +1,7 @@
 # Stone Skipping Challenge
 
+**▶ Play online: https://grayson6865-dotcom.github.io/stone-skipping-game/**
+
 An H5 canvas mini-game: skip a stone across the water as far as you can.
 
 ![Cover](cover.jpg)
